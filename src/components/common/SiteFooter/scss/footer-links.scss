@@ -1,0 +1,36 @@
+@use "styles/partials/global" as *;
+
+// @rel/../SiteFooter.scss
+
+.footer-links {
+  > .list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+
+    > .item {
+      > .link {
+        font-weight: 600;
+        text-decoration: none;
+      }
+    }
+  }
+
+  // --shared ----------------------------------------
+
+  // --interaction -----------------------------------
+  @at-root & {
+    > .list {
+      > .item {
+        > .link {
+          color: #e2e8f0;
+          transition: color 0.2s $ease;
+
+          &:hover {
+            color: #60a5fa;
+          }
+        }
+      }
+    }
+  }
+}

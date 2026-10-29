@@ -1,6 +1,6 @@
-@use "@styles/partials/global" as *;
+@use "styles/partials/global" as *;
 
-// @rel/../site-header.scss
+// @rel/../SiteHeader.scss
 
 .site-logo {
   display: block;
@@ -15,6 +15,11 @@
   // --shared ----------------------------------------
 
   // --interaction -----------------------------------
-  // @at-root & {
-  // }
+  @at-root & {
+    > .link {
+      &:hover {
+        color: var(--color-primary);
+      }
+    }
+  }
 }

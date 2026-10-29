@@ -1,0 +1,29 @@
+@use "styles/partials/global" as *;
+
+// @rel/../SiteHeader.scss
+
+.site-nav {
+  > .list {
+    display: flex;
+    gap: 1.5rem;
+
+  }
+
+  // --shared ----------------------------------------
+
+  // --interaction -----------------------------------
+  @at-root & {
+    > .list {
+      > .item {
+        > .link {
+          color: var(--color-text);
+          transition: color 0.2s $ease;
+
+          &:hover {
+            color: var(--color-primary);
+          }
+        }
+      }
+    }
+  }
+}

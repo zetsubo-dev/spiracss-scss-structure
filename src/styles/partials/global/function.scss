@@ -19,17 +19,29 @@
 @function breakpoint-next($name, $breakpoint-names: map.keys($breakpoints)) {
   $n: list.index($breakpoint-names, $name);
 
-  @return if($n < list.length($breakpoint-names), list.nth($breakpoint-names, $n + 1), null);
+  @if $n < list.length($breakpoint-names) {
+    @return list.nth($breakpoint-names, $n + 1);
+  } @else {
+    @return null;
+  }
 }
 
 @function breakpoint-min($name) {
   $min: map.get($breakpoints, $name);
 
-  @return if($min != 0, $min, null);
+  @if $min != 0 {
+    @return $min;
+  } @else {
+    @return null;
+  }
 }
 
 @function breakpoint-max($name) {
   $next: breakpoint-next($name);
 
-  @return if($next, breakpoint-min($next) - 0.02px, null);
+  @if $next {
+    @return breakpoint-min($next) - 0.02px;
+  } @else {
+    @return null;
+  }
 }
