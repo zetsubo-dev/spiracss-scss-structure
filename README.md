@@ -1,10 +1,10 @@
 # spiracss-scss-structure
 
-A SpiraCSS 0.5.0 sample using native CSS `@scope`, not framework-generated scoping.
+A SpiraCSS 0.7.1 sample using native CSS `@scope`, not framework-generated scoping.
 
 ## Runtime and setup
 
-Use Node.js **24.22.2 (24 LTS)** and npm **11.19.1** (`.node-version` / `.nvmrc`). Versions are exact and dependencies are locked.
+Use Node.js **24.24.0 (24 LTS)** and npm **11.21.3** (`.node-version` / `.nvmrc`). Versions are exact and dependencies are locked.
 
 ```sh
 npm ci
@@ -12,6 +12,7 @@ npm run verify:scss
 npm run lint:scss
 npm run build
 npm run audit:dependencies
+npm audit signatures
 ```
 
 ## Portable SCSS contract
@@ -38,7 +39,7 @@ Sass resolves the same bare imports from `src`; framework-specific aliases remai
 
 ## HTML-first practice and AI
 
-This repository is the SCSS-only reference and has no HTML pages or development server. For HTML-first practice, use a runnable sibling starter's About page and select `<main class="about-flow">...</main>` for **Generate SpiraCSS SCSS from Root** or the HTML CLI. Keep generated child files class-based. `npm run build` compiles this reference to `.cache/css`. Read `spiracss-ai-agent-doc.md` first; the full reference is optional. Both are synchronized from the official site at v0.5.0.
+This repository is the SCSS-only reference and has no HTML pages or development server. For HTML-first practice, use a runnable sibling starter's About page and select `<main class="about-flow">...</main>` for **Generate SpiraCSS SCSS from Root** or the HTML CLI. Keep generated child files class-based. `npm run build` compiles this reference to `.cache/css`. Read `spiracss-ai-agent-doc.md` first; the full reference is optional. Both are synchronized from the official site at v0.7.1.
 
 ## Dependency security
 
@@ -46,9 +47,7 @@ Install-time lifecycle scripts are disabled in `.npmrc`; do not disable that pro
 
 Use `npm ci` for the committed lockfile and run `npm run audit:dependencies` for development and production dependencies. Do not use `npm audit fix --force`, suppress advisories, or add speculative overrides. A clean audit is evidence about known advisories at check time, not a guarantee against unknown or supply-chain compromise.
 
-The Next.js samples use Next **16.4.3** / React **19.3.1**, including the October 2026 fixes. See [official Next.js security guidance](https://nextjs.org/blog/nextjs-security-update-october-14-2026). Recheck advisories before publishing. These changes do not publish npm packages or deploy the sample.
-
-See [SECURITY.md](SECURITY.md) for the verification date, exact remaining findings, and security overrides.
+On 2026-12-26, npm reported **0 known vulnerabilities** across development and production dependencies and verified the registry signatures of all audited packages. See [SECURITY.md](SECURITY.md) for reproduction steps. This starter uses no dependency overrides.
 
 ## Visual parity verification
 
