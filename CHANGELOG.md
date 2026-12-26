@@ -5,6 +5,7 @@
 - Update the SpiraCSS HTML CLI, Stylelint plugin and both AI guides to 0.7.1.
 - Pin Node.js 24.24.0 and npm 11.21.3. Update Stylelint to 18.3.0, stylelint-config-standard-scss to 18.0.0 and Sass to 1.109.0.
 - Refresh the lockfile. The full npm audit reported zero known vulnerabilities and registry signature verification passed.
+- Add the Solid starter to the shared sample set and verify whole-page PNG parity across all seven runnable samples.
 
 ## 2026-10-29
 

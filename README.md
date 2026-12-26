@@ -17,7 +17,7 @@ npm audit signatures
 
 ## Portable SCSS contract
 
-The 33 files under `src/components/`, `src/styles/`, and `src/assets/css/` are identical across all seven samples. Framework markup is not shared and does not own style isolation.
+The 33 files under `src/components/`, `src/styles/`, and `src/assets/css/` are identical across all eight samples. Framework markup is not shared and does not own style isolation.
 
 ```scss
 @use "styles/partials/global" as *;
@@ -51,8 +51,8 @@ On 2026-12-26, npm reported **0 known vulnerabilities** across development and p
 
 ## Visual parity verification
 
-The six runnable samples intentionally share the same Home/About content and rendered component placement. SCSS hashes and lint alone do not prove equal rendering.
+The seven runnable samples intentionally share the same Home/About content and rendered component placement. SCSS hashes and lint alone do not prove equal rendering.
 
-On 2026-10-29, full-page PNG captures matched byte-for-byte across all six production builds in Chromium at desktop 1366×900 DPR1 and mobile 390×844 DPR1 (mobile UA). Fonts were loaded and animations finished before capture. No image masks or pixel-difference tolerance were used.
+On 2026-12-26, full-page PNG captures matched byte-for-byte across all seven production builds in Chromium at desktop 1366×900 DPR1 and mobile 390×844 DPR1 (mobile UA). Fonts were loaded and animations finished before capture. No image masks or pixel-difference tolerance were used.
 
 Repeat that comparison after changing markup, copy, style loading or SCSS. Check both routes at the same viewport, browser and stable animation state. This result does not establish parity in other browser engines or for every viewport.
